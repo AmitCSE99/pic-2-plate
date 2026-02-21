@@ -1,0 +1,69 @@
+{
+  "common": {
+    "app_name": "Pic 2 Plate",
+    "loading": "Loading...",
+    "error_generic": "Something went wrong. Please try again.",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "back": "Back",
+    "done": "Done"
+  },
+  "tabs": {
+    "home": "Home",
+    "scan": "Scan",
+    "recipes": "Recipes",
+    "pantry": "Pantry",
+    "profile": "Profile"
+  },
+  "auth": {
+    "sign_in": "Sign In",
+    "sign_up": "Sign Up",
+    "sign_out": "Sign Out",
+    "email_placeholder": "Enter your email",
+    "password_placeholder": "Enter your password",
+    "continue_with_google": "Continue with Google",
+    "continue_with_apple": "Continue with Apple",
+    "continue_with_email": "Continue with Email"
+  },
+  "scan": {
+    "title": "Scan Ingredients",
+    "tap_to_scan": "Tap to scan ingredients",
+    "processing": "Detecting ingredients...",
+    "no_ingredients_found": "No ingredients detected. Try again.",
+    "scan_limit_reached": "Monthly scan limit reached. Upgrade to Premium for unlimited scans."
+  },
+  "recipes": {
+    "title": "Recipes",
+    "generating": "Generating recipes...",
+    "no_recipes": "No recipes found. Scan some ingredients first.",
+    "prep_time": "Prep: {{minutes}} min",
+    "cook_time": "Cook: {{minutes}} min",
+    "servings": "{{count}} servings"
+  },
+  "pantry": {
+    "title": "Pantry",
+    "add_item": "Add Item",
+    "empty_pantry": "Your pantry is empty. Add ingredients to get started.",
+    "expiring_soon": "Expiring Soon",
+    "expired": "Expired",
+    "expires_on": "Expires {{date}}"
+  },
+  "profile": {
+    "title": "Profile",
+    "dietary_preferences": "Dietary Preferences",
+    "allergens": "Allergens",
+    "subscription": "Subscription",
+    "free_tier": "Free",
+    "premium_tier": "Premium",
+    "scans_remaining": "{{count}} scans remaining this month",
+    "upgrade_to_premium": "Upgrade to Premium"
+  },
+  "allergens": {
+    "warning_title": "Allergen Warning",
+    "warning_message": "This recipe contains ingredients you are allergic to: {{allergens}}.",
+    "contains": "Contains: {{allergens}}"
+  }
+}
